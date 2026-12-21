@@ -1,0 +1,19 @@
+# Environment variables
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Vercel
+.vercel/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,214 @@
+
+.registration-section {
+    min-height: 100vh;
+    padding: 80px 0;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(183,245,27,.08), transparent 30%),
+        #050505;
+}
+
+.back-link {
+    color: #ccc;
+    font-size: 13px;
+}
+
+.back-link:hover {
+    color: var(--lime);
+}
+
+.registration-title {
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 900;
+    margin-top: 15px;
+}
+
+.registration-title span {
+    color: var(--lime);
+}
+
+.registration-subtitle {
+    color: #999;
+    font-size: 14px;
+}
+
+.registration-card {
+    max-width: 900px;
+    margin: auto;
+    padding: 45px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 20px;
+    box-shadow: 0 20px 70px rgba(0,0,0,.4);
+}
+
+.form-heading {
+    margin-bottom: 35px;
+}
+
+.form-heading h3 {
+    font-weight: 800;
+}
+
+.form-heading p {
+    color: #999;
+    font-size: 13px;
+}
+
+.form-section-title {
+    font-size: 12px;
+    color: var(--lime);
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.registration-card label {
+    display: block;
+    color: #ddd;
+    font-size: 12px;
+    margin-bottom: 9px;
+}
+
+.registration-card .form-control,
+.registration-card .form-select {
+    min-height: 48px;
+    background-color: #191919;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.registration-card .form-control::placeholder {
+    color: #777;
+}
+
+.registration-card .form-control:focus,
+.registration-card .form-select:focus {
+    border-color: var(--lime);
+    box-shadow: 0 0 0 3px rgba(183,245,27,.1);
+}
+
+.registration-card .form-select option {
+    background: #191919;
+}
+
+.form-divider {
+    height: 1px;
+    background: #303030;
+    margin: 35px 0;
+}
+
+.plan-option {
+    display: block;
+    height: 100%;
+    cursor: pointer;
+}
+
+.plan-option input {
+    position: absolute;
+    opacity: 0;
+}
+
+.plan-content {
+    position: relative;
+    height: 100%;
+    min-height: 160px;
+    padding: 22px 15px;
+    background: #191919;
+    border: 1px solid #333;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.plan-option input:checked + .plan-content {
+    border-color: var(--lime);
+    background: rgba(183,245,27,.06);
+}
+
+.plan-content h5 {
+    font-size: 13px;
+    color: var(--lime);
+    font-weight: 800;
+}
+
+.plan-content h3 {
+    font-size: 25px;
+    font-weight: 900;
+    margin-top: 15px;
+}
+
+.plan-content small {
+    font-size: 10px;
+    color: #999;
+}
+
+.plan-content p {
+    font-size: 11px;
+    color: #aaa;
+    margin-top: 12px;
+}
+
+.plan-badge {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 8px;
+    color: #111;
+    background: var(--lime);
+    padding: 5px 8px;
+    border-radius: 10px;
+    font-weight: 800;
+}
+
+.terms-check {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.terms-check .form-check-input {
+    background-color: #222;
+    border-color: #555;
+}
+
+.terms-check .form-check-input:checked {
+    background-color: var(--lime);
+    border-color: var(--lime);
+}
+
+.terms-check .form-check-label {
+    margin: 0;
+    font-size: 12px;
+}
+
+.register-btn {
+    min-height: 52px;
+}
+
+.login-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #999;
+    font-size: 12px;
+}
+
+.login-text a {
+    color: var(--lime);
+    font-weight: 700;
+}
+
+#formMessage {
+    font-size: 13px;
+    text-align: center;
+}
+
+@media(max-width:576px) {
+    .registration-card {
+        padding: 25px 18px;
+    }
+
+    .registration-section {
+        padding: 55px 0;
+    }
+}

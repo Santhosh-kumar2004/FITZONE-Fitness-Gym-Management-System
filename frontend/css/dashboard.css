@@ -1,0 +1,332 @@
+
+body {
+    background: #0b0e0b;
+    color: #fff;
+    font-family: 'Outfit', sans-serif;
+}
+
+.dashboard-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #141914;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #293029;
+    position: fixed;
+    height: 100vh;
+}
+
+.brand {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 800;
+    text-decoration: none;
+    margin-bottom: 55px;
+}
+
+.brand span {
+    color: #c6ff00;
+}
+
+.sidebar-label {
+    color: #777;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.sidebar-link {
+    display: block;
+    color: #aaa;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+.sidebar-link i {
+    margin-right: 10px;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    color: #c6ff00;
+    background: #252d1d;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.logout-btn {
+    width: 100%;
+    border: none;
+    background: #252d1d;
+    color: #c6ff00;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+.dashboard-main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 35px;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.dashboard-header h2 {
+    font-weight: 800;
+}
+
+.dashboard-header p,
+.welcome-banner p {
+    color: #999;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #c6ff00;
+    color: #111;
+}
+
+.welcome-banner {
+    padding: 45px;
+    border-radius: 18px;
+    background:
+        linear-gradient(90deg, #151c12 15%, rgba(15,20,15,.75)),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=85") center/cover;
+    margin-bottom: 30px;
+}
+
+.welcome-tag,
+.section-tag {
+    color: #c6ff00;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.welcome-banner h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.welcome-banner h1 span {
+    color: #c6ff00;
+}
+
+.dashboard-btn {
+    display: inline-block;
+    background: #c6ff00;
+    color: #111;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card,
+.workout-card,
+.membership-card {
+    background: #151b15;
+    border: 1px solid #293329;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.stat-card i,
+.workout-card i {
+    color: #c6ff00;
+    font-size: 27px;
+}
+
+.stat-card h3 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+.stat-card p,
+.workout-card p,
+.membership-card p {
+    color: #999;
+    margin-bottom: 0;
+}
+
+.dashboard-section {
+    margin-top: 45px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2,
+.membership-card h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+.workout-card {
+    height: 100%;
+    transition: .3s;
+}
+
+.workout-card:hover {
+    transform: translateY(-7px);
+    border-color: #c6ff00;
+}
+
+.workout-card h4 {
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.workout-card span {
+    display: inline-block;
+    color: #c6ff00;
+    margin-top: 18px;
+}
+
+.membership-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.plan-status {
+    text-align: center;
+    min-width: 150px;
+}
+
+.plan-status i {
+    color: #c6ff00;
+    font-size: 30px;
+}
+
+.plan-status h4 {
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.plan-status span {
+    color: #c6ff00;
+    font-size: 13px;
+}
+
+.profile-icon {
+    font-size: 50px;
+    color: #c6ff00;
+}
+
+.dashboard-footer {
+    color: #777;
+    text-align: center;
+    margin-top: 60px;
+    font-size: 12px;
+}
+
+@media(max-width: 992px) {
+    .sidebar {
+        width: 200px;
+    }
+
+    .dashboard-main {
+        margin-left: 200px;
+        width: calc(100% - 200px);
+        padding: 22px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    .sidebar {
+        width: 65px;
+        padding: 20px 8px;
+    }
+
+    .sidebar .brand {
+        font-size: 0;
+        margin-bottom: 35px;
+    }
+
+    .sidebar .brand span {
+        font-size: 0;
+    }
+
+    .sidebar-label,
+    .sidebar-link:not(.active) {
+        display: none;
+    }
+
+    .sidebar-link {
+        font-size: 0;
+        text-align: center;
+    }
+
+    .sidebar-link i {
+        font-size: 20px;
+        margin: 0;
+    }
+
+    .logout-btn {
+        font-size: 0;
+    }
+
+    .logout-btn i {
+        font-size: 18px;
+    }
+
+    .dashboard-main {
+        margin-left: 65px;
+        width: calc(100% - 65px);
+        padding: 15px;
+    }
+
+    .welcome-banner {
+        padding: 25px;
+    }
+
+    .welcome-banner h1 {
+        font-size: 27px;
+    }
+
+    .membership-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
