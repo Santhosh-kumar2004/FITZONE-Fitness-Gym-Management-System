@@ -1,4 +1,6 @@
 
+const API_URL = "https://fitzone-fitness-gym-management-system.onrender.com";
+
 const registerForm = document.getElementById("registrationForm");
 
 registerForm.addEventListener("submit", async function (event) {
@@ -21,16 +23,13 @@ registerForm.addEventListener("submit", async function (event) {
     };
 
     try {
-        const response = await fetch(
-            "http://127.0.0.1:8000/members/register",
-            {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify(memberData)
-            }
-        );
+        const response = await fetch(`${API_URL}/members/register`, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(memberData)
+        });
 
         const result = await response.json();
 

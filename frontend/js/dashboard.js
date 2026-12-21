@@ -1,4 +1,4 @@
-
+const API_URL = "https://fitzone-fitness-gym-management-system.onrender.com";
 const token = localStorage.getItem("access_token");
 const fullName = localStorage.getItem("full_name");
 
@@ -18,7 +18,7 @@ document.getElementById("logoutBtn").addEventListener("click", function () {
 
     window.location.href = "login.html";
 });
-const API_URL = "http://127.0.0.1:8000";
+
 
 async function loadMemberProfile() {
     const token = localStorage.getItem("access_token");

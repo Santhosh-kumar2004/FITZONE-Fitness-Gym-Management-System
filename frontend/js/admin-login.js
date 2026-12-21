@@ -1,5 +1,4 @@
-
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://fitzone-fitness-gym-management-system.onrender.com";
 
 document.getElementById("adminLoginForm").addEventListener("submit", async function(e) {
 

@@ -1,4 +1,6 @@
 
+const API_URL = "https://fitzone-fitness-gym-management-system.onrender.com";
+
 const loginForm = document.getElementById("loginForm");
 
 loginForm.addEventListener("submit", async function (event) {
@@ -16,7 +18,7 @@ loginForm.addEventListener("submit", async function (event) {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:8000/auth/login",
+            `${API_URL}/auth/login`,
             {
                 method: "POST",
                 headers: {
